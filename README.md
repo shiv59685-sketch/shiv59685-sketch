@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hi, I'm Sourav
 
-<!--
-**shiv59685-sketch/shiv59685-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- 🎓 Beginner in Cybersecurity
+- 💻 Currently learning Kali Linux & Networking
+- 🚀 Interested in Ethical Hacking & Cloud Basics
+- 📍 Based in India
+
+---
+
+## ⚒️ Skills
+- Basic Networking
+- Linux (Kali Linux)
+- Port Scanning (Nmap)
+- Cybersecurity Fundamentals
+
+---
+
+## 🛠️ Tools I Use
+- Kali Linux
+- Nmap
+- Wireshark
+- Git & GitHub
+
+---
+
+## 📂 Projects
+- 🔍 Network Scanner (Beginner Level)
+- 📊 Basic Port Scanning Logs
+- ☁️ Cloud Basics Notes
+
+---
+
+## 📘 Learning Journey
+I am currently focusing on:
+- Cybersecurity Basics
+- Networking Concepts
+- Hands-on Practice with Tools
+
+---
+
+## 📫 Contact Me
+- GitHub: https://github.com/your-username
+
+---
+
+⭐ *Thanks for visiting my profile!*
